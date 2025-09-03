@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: 'Merriweather', serif;
+  display: flex;
+  background: url("imgs/base.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+h1, h2, h3, .sidebar h2, .tab-buttons button {
+  font-family: 'Cinzel', serif;
+}
+
+
+/* ==== SIDEBAR ==== */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 240px;
+  height: 100vh;
+  background: rgba(77, 167, 225, 0.95); /* azul do céu, com leve transparência */
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 240px;
+  height: 100vh;
+  background: url("imgs/sidebar-imgs/download (11).jpeg.jpg") no-repeat center center;
+  background-size: cover;   /* faz a imagem cobrir toda a sidebar */
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar button {
+  border: none;
+  background: transparent;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.3s;
+}
+
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ==== CONTEÚDO ==== */
+.content {
+  margin-left: 260px;
+  padding: 20px;
+  flex: 1;
+}
+
+#info {
+  background: rgba(255, 255, 255, 0.85); /* branco translúcido mais forte */
+  color: #2c3e50;
+  padding: 20px;
+  border-radius: 12px;
+  min-height: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+#info h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+/* ==== BOTÕES DE LUGARES ==== */
+.tab-buttons {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tab-buttons button {
+  background: #bda30e;   /* dourado/amarelo que combina com a luz da imagem */
+  border: none;
+  padding: 8px 14px;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-buttons button:hover {
+  background: #8b5e3c; /* marrom telhado ao passar o mouse */
+  color: #fff;
+}
+
+/* ==== CONTEÚDO DOS LUGARES ==== */
+.tab-content {
+  margin-top: 15px;
+  padding: 14px;
+  background: #f9e7c0; /* amarelo claro suave */
+  border-radius: 6px;
+  color: #2c3e50;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
